@@ -367,7 +367,7 @@ void write_inode_table(int fd) {
 	// TODO It's all yours
 	// TODO finish the inode entries for the other files
 	struct ext2_inode root_dir_inode = {0};
-	lost_and_found_inode.i_mode = EXT2_S_IFDIR
+	root_dir_inode.i_mode = EXT2_S_IFDIR
 	                              | EXT2_S_IRUSR
 	                              | EXT2_S_IWUSR
 	                              | EXT2_S_IXUSR
